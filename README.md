@@ -1,0 +1,1 @@
+# skate-astana-bot
